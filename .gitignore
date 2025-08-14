@@ -1,34 +1,57 @@
-# Gradle files
-.gradle/
-build/
 
-# Local configuration file (sdk path, etc)
-local.properties
+# 🍕 Pizza Points – Android/Web App
 
-# Log/OS Files
-*.log
+A simple rewards system for pizza lovers!  
+Earn points on every order, redeem them for tasty rewards.  
+This repository contains the complete project ready to be deployed as a web app or converted into an Android APK.
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+---
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+## ✨ Features
+- Signup bonus: **50 points**
+- ₹100 spend = **10 points**
+- **100 points = ₹50** off
+- Fresh, modern UI
+- Responsive design (mobile + desktop)
 
-# Keystore files
-*.jks
-*.keystore
+---
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+## 📦 How to Upload This Project to Your Own GitHub
 
-# Android Profiling
-*.hprof
+### 1. Create a New Repository
+1. Login to [GitHub](https://github.com)
+2. Click the **"+"** icon (top-right corner) → **"New repository"**
+3. Enter repository name: `Pizza-Points`
+4. Select **Public**
+5. Click **Create repository**
+
+---
+
+### 2. Upload the Files
+- Click **Add file → Upload files**
+- Select all project files from your computer
+- Click **Commit changes**
+
+---
+
+## 📱 Build APK for Play Store
+1. Open the project in **Android Studio** (if converting to Android app)
+2. Go to **Build → Build Bundle(s) / APK(s) → Build APK(s)**
+3. Find the APK in:
+
+app/build/outputs/apk/debug/
+
+4. To release for Play Store:
+- **Build → Generate Signed Bundle/APK**
+- Fill keystore details
+- Choose `release` build
+5. Upload to your **Google Play Console**
+
+---
+
+## 📝 Notes
+- Keep your signing key safe.
+- Points system and rewards logic are customizable.
+- Works perfectly as a PWA (Progressive Web App).
+
+---
